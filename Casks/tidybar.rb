@@ -2,8 +2,7 @@ cask "tidybar" do
   version "1.0.0"
   sha256 "405a3936c545a580ae64757e166519dbe20519da8f2b3978494392cf6c2a7982"
 
-  url "https://github.com/umikabu/TidyBar/releases/download/v#{version}/TidyBar-#{version}-arm64.dmg",
-      verified: "github.com/umikabu/TidyBar/"
+  url "https://github.com/umikabu/TidyBar/releases/download/v#{version}/TidyBar-#{version}-arm64.dmg"
   name "TidyBar"
   desc "Menu bar manager that hides icons and opens them in one click"
   homepage "https://umikabu.github.io/TidyBar/"
