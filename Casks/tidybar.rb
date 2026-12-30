@@ -1,6 +1,6 @@
 cask "tidybar" do
-  version "1.0.0"
-  sha256 "405a3936c545a580ae64757e166519dbe20519da8f2b3978494392cf6c2a7982"
+  version "1.0.1"
+  sha256 "f222e2af341888abf1252d9b24c819f8a4a58d3c4bd8cb3364158805478b342d"
 
   url "https://github.com/umikabu/TidyBar/releases/download/v#{version}/TidyBar-#{version}-arm64.dmg"
   name "TidyBar"
